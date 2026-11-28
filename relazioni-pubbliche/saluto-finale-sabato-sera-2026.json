@@ -1,0 +1,33 @@
+{
+  "shares": [
+    {
+      "sectionId": "sab-sera",
+      "coupleName": "Marcelo e Annalisa",
+      "day": "Sabato 28 novembre 2026",
+      "time": "",
+      "speakerLanguage": "it",
+      "translations": {
+        "it": {
+          "title": "Saluto finale del sabato sera",
+          "body": "Questa è l’ultima sera che ci incontriamo in questa sala. Ci teniamo a salutarvi e abbracciarvi e a darvi appuntamento al prossimo meeting.\n\nIntanto, niente malinconia, perché ora ci trasferiamo nell’adiacente sala Pascal per fare festa insieme. Grazie a tutti!"
+        },
+        "fr": {
+          "title": "Salutations de clôture du samedi soir",
+          "body": "C’est la dernière soirée où nous nous retrouvons dans cette salle. Nous tenons à vous saluer, à vous serrer dans nos bras et à vous donner rendez-vous à la prochaine rencontre.\n\nMais pour l’instant, pas de mélancolie, car nous allons rejoindre la salle Pascal, juste à côté, pour faire la fête ensemble. Merci à tous !"
+        },
+        "es": {
+          "title": "Despedida del sábado por la noche",
+          "body": "Esta es la última noche que nos reunimos en esta sala. Queremos despediros, abrazaros y emplazaros al próximo encuentro.\n\nMientras tanto, nada de melancolía, porque ahora nos trasladamos a la sala Pascal, que está al lado, para celebrar juntos. ¡Gracias a todos!"
+        },
+        "en": {
+          "title": "Saturday Evening Farewell",
+          "body": "This is our last evening together in this room. We want to say goodbye, give you all a hug, and look forward to seeing you at the next meeting.\n\nBut for now, no sadness, because we’re heading next door to the Pascal room to celebrate together. Thank you, everyone!"
+        },
+        "pt": {
+          "title": "Despedida de sábado à noite",
+          "body": "Esta é a última noite em que nos encontramos nesta sala. Queremos despedir-nos de vós, abraçar-vos e marcar encontro no próximo meeting.\n\nEntretanto, nada de melancolia, porque agora vamos para a sala Pascal, mesmo ao lado, para fazermos festa juntos. Obrigado a todos!"
+        }
+      }
+    }
+  ]
+}
