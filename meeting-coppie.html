@@ -207,11 +207,18 @@ function getActiveShares() {
     const ids = appState.selectedShareIds || [];
     return all.filter(s => ids.includes(s.id));
   } else {
-    return all;
+    const rank = new Map([...(appState.sections || [])].sort((a,b)=>(a.order||0)-(b.order||0)).map((sec,i)=>[sec.id,i]));
+    return all.map((share,i)=>({share,i})).sort((a,b)=>(rank.get(a.share.sectionId)??999)-(rank.get(b.share.sectionId)??999)||a.i-b.i).map(v=>v.share);
   }
 }
 
 function renderShareCard(share, lang, section, ui) {
+  if (appState.displayMode === 'all' && share.publicSlidePositions?.length && share.translations?.it?.body) {
+    try {
+      const prepared = preparePublicSlideReading(share.translations, share.publicSlidePositions);
+      share = {...share, readingBlocks:prepared.readingBlocks, inlineSlides:prepared.inlineSlides};
+    } catch (err) { console.error('Slide archivio:', share.id, err); }
+  }
   const content = share.translations?.[lang]?.title ? share.translations[lang] : share.translations?.it;
   const parts = [
     section ? e("div", { style:{display:"inline-block", padding:"4px 14px", borderRadius:"20px", background:"rgba(200,169,110,0.12)", border:"1px solid rgba(200,169,110,0.25)", color:"#c8a96e", fontSize:"13px", marginBottom:"16px"} }, section.icon + " " + section.label) : null,
